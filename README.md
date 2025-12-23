@@ -61,10 +61,6 @@ A full-stack photo download platform built with React, Express, MongoDB, and Clo
    npm run dev
    ```
 
-## Admin Login
-
-- Email: admin@example.com
-- Password: admin123
 
 ## API Endpoints
 
